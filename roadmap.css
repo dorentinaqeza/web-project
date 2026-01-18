@@ -1,0 +1,310 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Burger icon i bardhë */
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+
+/* NavBar */
+.navbar-brand{
+     font-family: "Great Vibes", cursive;
+     font-size: 32px;
+     font-weight: 600;
+     cursor: pointer;
+     position: relative;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+
+.navbar .nav-link:hover {
+    color: #4ac2fe;
+}
+
+
+.tooltip {
+  position: absolute;
+  left: 90%;
+  transform: translate(-20%);
+  color: rgb(3, 159, 180);
+  font-size: 12px;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* LINK-at e navbarit (Home, About...) */
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #4ac2fe !important;
+}
+
+/* Dropdown menu bg + tekst */
+.dropdown-menu {
+  background-color: #000 !important;
+  border: none !important;
+}
+
+.dropdown-menu .dropdown-item {
+  color: #fff !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #000 !important; /* ose #111 */
+  color: #4ac2fe !important;
+}
+
+@media (max-width: 991px) {
+  #navbarNavDropdown {
+    background-color: #000 !important;
+  }
+}
+
+
+
+
+
+.title {
+  text-align: center;
+  font-size: 60px;
+ font-family: "EB Garamond", serif;
+  padding-top: 15%;
+  color: white;
+}
+
+.titlee{
+  color: #0b510d;
+    font-family: "EB Garamond", serif;
+
+}
+
+.title1{
+  color: #a26201;
+  font-family: "EB Garamond", serif;
+
+}
+
+.title2{
+  color: #003f72;
+  font-family: "EB Garamond", serif;
+
+}
+
+.title3{
+  color: red;
+  font-family: "EB Garamond", serif;
+
+}
+
+.diiv{
+  background: #000;
+  color: #fff;
+  padding: 80px 20px;
+  min-height: 100vh;
+}
+
+.diiv .title{
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.diiv .subtitle{
+  text-align: center;
+  color: #b8c7cc;
+  margin-bottom: 60px;
+  font-size: 18px;
+}
+
+/* Roadmap container */
+.roadmap{
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* Line in the middle */
+.roadmap .line{
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background: rgba(74, 194, 254, 0.35);
+}
+
+/* Each step */
+.step{
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  margin: 50px 0;
+}
+
+/* Icon bubble */
+.step .icon{
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #000;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 0 6px rgba(74, 194, 254, 0.15);
+}
+
+
+.green { background: #0b510d; }
+.orange { background: #a26201; }
+.blue { background: #003f72; }
+.red {background-color: red;}
+
+.step .card{
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 14px;
+  padding: 18px 20px;
+  width: 45%;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+  backdrop-filter: blur(6px);
+}
+
+/* Make cards alternate left/right */
+.step:nth-child(even) .card{
+  margin-left: auto;
+}
+
+/* Titles */
+.step .card h2{
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #4ac2fe;
+}
+
+/* List */
+.step .card ul{
+  margin: 0;
+  padding-left: 18px;
+}
+
+.step .card li{
+  margin: 8px 0;
+  color: #e8f2f6;
+}
+
+/* Footer */
+  .footer-dark{
+  background:#060b12;
+  color:#fff;
+}
+
+.footer-brand{
+  font-family:"Great Vibes", cursive;
+  font-size:40px;
+  margin:0;
+}
+
+.footer-title{
+  color:#fff;
+  font-weight:600;
+  margin-bottom:12px;
+}
+
+.footer-text{
+  color:#b8c7cc;
+  margin:0;
+}
+
+.footer-links a{
+  color:#fff;
+  text-decoration:none;
+  display:inline-block;
+  padding:6px 0;
+  transition:.2s;
+}
+
+.footer-links a:hover{
+  color:#4ac2fe;
+}
+
+.footer-mail{
+  color:#4ac2fe;
+  text-decoration:none;
+}
+
+.footer-line{
+  border-color: rgba(255,255,255,.12);
+}
+
+.footer-copy{
+  color:#b8c7cc;
+}
+
+.social-btn{
+  width:40px;
+  height:40px;
+  border-radius:10px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid rgba(255,255,255,.2);
+  color:#fff;
+  text-decoration:none;
+  transition:.2s;
+}
+
+.social-btn:hover{
+  color:#4ac2fe;
+  border-color:#4ac2fe;
+}
+
+
+
+@media (max-width: 768px){
+  .roadmap .line{
+    left: 20px;
+    transform: none;
+  }
+
+  .step{
+    padding-left: 60px;
+  }
+
+  .step .icon{
+    left: 20px;
+    transform: none;
+  }
+
+  .step .card{
+    width: 100%;
+    margin-left: 0 !important;
+  }
+
+  .diiv .title{
+    font-size: 34px;
+  }
+}

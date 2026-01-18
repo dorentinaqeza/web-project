@@ -1,0 +1,266 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Burger icon i bardhë */
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+
+/* NavBar */
+.navbar-brand{
+     font-family: "Great Vibes", cursive;
+     font-size: 32px;
+     font-weight: 600;
+     cursor: pointer;
+     position: relative;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+
+.navbar .nav-link:hover {
+    color: #4ac2fe;
+}
+
+
+.tooltip {
+  position: absolute;
+  left: 90%;
+  transform: translate(-20%);
+  color: rgb(3, 159, 180);
+  font-size: 12px;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* LINK-at e navbarit (Home, About...) */
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #4ac2fe !important;
+}
+
+/* Dropdown menu bg + tekst */
+.dropdown-menu {
+  background-color: #000 !important;
+  border: none !important;
+}
+
+.dropdown-menu .dropdown-item {
+  color: #fff !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #000 !important; /* ose #111 */
+  color: #4ac2fe !important;
+}
+
+@media (max-width: 991px) {
+  #navbarNavDropdown {
+    background-color: #000 !important;
+  }
+}
+
+
+.dQ{
+    background-color: black;
+    padding: 10%;
+}
+
+.dQ h1{
+    text-align: center;
+    color: white;
+    font-size: 55px;
+    font-family: "Great Vibes", cursive;
+}
+
+input[type=text], select, textarea {
+  width: 50%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+input[type=submit] {
+  background-color: #000000;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 2px solid #00283d;
+}
+
+input[type=submit]:hover {
+  background-color: #00283d;
+}
+
+.container {
+  border-radius: 5px;
+  padding: 20px;
+  color: white;
+  font-family: serif;
+  font-size: 20px;
+ 
+}
+
+
+
+
+
+
+/* ===== Contact fixes ===== */
+.dQ{
+  padding: 90px 20px 60px ;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.dQ .container{
+  max-width: 520px;
+  margin: 35px auto 0 auto;
+  padding: 26px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+
+
+.dQ input[type=text],
+.dQ textarea{
+  width: 100% ;
+  background: #000;
+  color: #fff;
+  border: 1px solid rgba(74,194,254,0.55);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+
+.dQ input[type=text]:focus,
+.dQ textarea:focus{
+  outline: none;
+  border-color: #4ac2fe;
+  box-shadow: 0 0 0 2px rgba(74,194,254,0.22);
+}
+
+/* submit button */
+.dQ input[type=submit]{
+  width: 100%;
+  background: #4ac2fe;
+  color: #000;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+}
+
+.dQ button{
+  background-color: #006ca5;
+  width: 100%;
+  border-radius: 5px;
+  color: white;
+}
+
+.dQ input[type=submit]:hover{
+  background: #38b4ee;
+}
+
+/* Footer */
+  .footer-dark{
+  background:#060b12;
+  color:#fff;
+}
+
+.footer-brand{
+  font-family:"Great Vibes", cursive;
+  font-size:40px;
+  margin:0;
+}
+
+.footer-title{
+  color:#fff;
+  font-weight:600;
+  margin-bottom:12px;
+}
+
+.footer-text{
+  color:#b8c7cc;
+  margin:0;
+}
+
+.footer-links a{
+  color:#fff;
+  text-decoration:none;
+  display:inline-block;
+  padding:6px 0;
+  transition:.2s;
+}
+
+.footer-links a:hover{
+  color:#4ac2fe;
+}
+
+.footer-mail{
+  color:#4ac2fe;
+  text-decoration:none;
+}
+
+.footer-line{
+  border-color: rgba(255,255,255,.12);
+}
+
+.footer-copy{
+  color:#b8c7cc;
+}
+
+.social-btn{
+  width:40px;
+  height:40px;
+  border-radius:10px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid rgba(255,255,255,.2);
+  color:#fff;
+  text-decoration:none;
+  transition:.2s;
+}
+
+.social-btn:hover{
+  color:#4ac2fe;
+  border-color:#4ac2fe;
+}
+
+
+
+/* Mobile */
+@media (max-width: 768px){
+  .dQ{
+    padding-top: 80px ;
+  }
+  .dQ h1{
+    font-size: 34px;
+  }
+}

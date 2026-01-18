@@ -1,0 +1,304 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+  background-color: black;
+}
+
+/* Burger icon i bardhë */
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+
+/* NavBar */
+.navbar-brand{
+     font-family: "Great Vibes", cursive;
+     font-size: 32px;
+     font-weight: 600;
+     cursor: pointer;
+     position: relative;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+
+.navbar .nav-link:hover {
+    color: #4ac2fe;
+}
+
+
+.tooltip {
+  position: absolute;
+  left: 90%;
+  transform: translate(-20%);
+  color: rgb(3, 159, 180);
+  font-size: 12px;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* LINK-at e navbarit (Home, About...) */
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff !important;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #4ac2fe !important;
+}
+
+/* Dropdown menu bg + tekst */
+.dropdown-menu {
+  background-color: #000 !important;
+  border: none !important;
+}
+
+.dropdown-menu .dropdown-item {
+  color: #fff !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #000 !important; /* ose #111 */
+  color: #4ac2fe !important;
+}
+
+@media (max-width: 991px) {
+  #navbarNavDropdown {
+    background-color: #000 !important;
+  }
+}
+
+
+/* about */
+.Dq {
+  position: relative;
+  background: #000;
+  color: #fff;
+}
+
+.Dq h1{
+    margin-left: 50%;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding-top: 5%;
+    
+}
+
+.Dq p{
+    
+    color: white;
+    margin-left: 40%;
+    padding-top: 3%;
+
+}
+
+.Dq p span{
+    color: rgb(8, 154, 159);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Dq img{
+    width: 17%;
+    font-family: monospace;
+    margin-left: 15%;
+    margin-top: -25%;
+    clip-path: circle(62% at right);
+    transition: transform 0.4s ease;
+    box-shadow:  0 6px 20px 0 rgb(0, 88, 84);
+}
+
+
+
+
+
+
+.D{
+    background-color: black;
+    color: white;
+    padding: 7%;
+}
+
+
+.D h1{
+    margin-left: 10%;
+    font-size: 50px;
+}
+
+.D h6{
+    margin-left: 10%;
+
+}
+
+.D img{
+    width: 30%;
+    border-radius: 10px;
+    margin-left: 50%;
+    margin-top: -17%;
+}
+
+
+/* card*/
+
+.cards-row {
+  width: 100%;
+  border-radius: 5px;
+  background-color: black;
+  padding: 10%;
+}
+
+.cards-row{
+    box-shadow: 0 4px 20px 0 rgb(0, 88, 84);
+    
+}
+
+.cards-title{
+    font-family: serif;
+    font-size: 30px;
+    text-align: center;
+    color: white;
+}
+
+
+
+.row.custom-cards {
+  width: 100%;
+  border-radius: 5px;
+  background-color: black;
+  padding: 10%;
+}
+
+/* Footer */
+  .footer-dark{
+  background:#060b12;
+  color:#fff;
+}
+
+.footer-brand{
+  font-family:"Great Vibes", cursive;
+  font-size:40px;
+  margin:0;
+}
+
+.footer-title{
+  color:#fff;
+  font-weight:600;
+  margin-bottom:12px;
+}
+
+.footer-text{
+  color:#b8c7cc;
+  margin:0;
+}
+
+.footer-links a{
+  color:#fff;
+  text-decoration:none;
+  display:inline-block;
+  padding:6px 0;
+  transition:.2s;
+}
+
+.footer-links a:hover{
+  color:#4ac2fe;
+}
+
+.footer-mail{
+  color:#4ac2fe;
+  text-decoration:none;
+}
+
+.footer-line{
+  border-color: rgba(255,255,255,.12);
+}
+
+.footer-copy{
+  color:#b8c7cc;
+}
+
+.social-btn{
+  width:40px;
+  height:40px;
+  border-radius:10px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid rgba(255,255,255,.2);
+  color:#fff;
+  text-decoration:none;
+  transition:.2s;
+}
+
+.social-btn:hover{
+  color:#4ac2fe;
+  border-color:#4ac2fe;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .Dq h1,
+  .Dq p
+  {
+    margin-left: 0 ;
+    text-align: center;
+  }
+
+  .Dq h1 {
+    font-size: 34px;
+    padding-top: 20px;
+  }
+
+  .Dq p {
+    padding-top: 12px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  
+  .Dq img {
+    width: 65% ;
+    margin: 24px auto 0 auto ;
+    display: block;
+    margin-top: 20px ;
+    clip-path: circle(50% at 50% 50%) ;
+  }
+
+  
+
+  .D h1,
+  .D h6 {
+    margin-left: 0 ;
+    text-align: center;
+  }
+
+  .D h1 {
+    font-size: 34px;
+  }
+
+  .D h6 {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .D img {
+    width: 80% ;
+    margin: 22px auto 0 auto ;
+    display: block;
+    margin-top: 20px ;
+  }
+}
